@@ -57,3 +57,4 @@ Step 56: Q4: Document recvcount and recvtype parameters
 Step 57: Q4: Document root process rank parameter
 Step 58: Q4: Configure 4 processes with unitSize 4
 Step 59: Q4: Populate 16 integers on root Rank 0
+Step 60: Q4: Scatter 4-element chunks to worker ranks
