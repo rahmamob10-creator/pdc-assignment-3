@@ -97,3 +97,4 @@ Step 96: Q3: Explain three-stage MPI application lifecycle
 Step 97: Q3: Document MPI_INIT environment setup role
 Step 98: Q3: Document MPI_COMM_SIZE process count role
 Step 99: Q3: Document MPI_COMM_RANK process ID role
+Step 100: Q3: Document MPI_SEND point-to-point transmit
