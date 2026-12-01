@@ -3,3 +3,4 @@ Step 2: Q1: Unpack MPJ Express debugger package
 Step 3: Q1: Copy MPJ debugger JAR to Eclipse plugins
 Step 4: Q1: Launch Eclipse as Administrator
 Step 5: Q1: Verify MPJ Express run configuration option
+Step 6: Q1: Create Java project for MPJ Express
