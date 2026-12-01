@@ -7,3 +7,4 @@ Step 6: Q1: Create Java project for MPJ Express
 Step 7: Q1: Add external mpj.jar to build path
 Step 8: Q1: Configure multicore device and process count
 Step 9: Q1: Set MPJ environment path for multicore run
+Step 10: Q1: Add debug port 8000 in MPJ Parameters
