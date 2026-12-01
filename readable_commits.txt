@@ -42,3 +42,4 @@ Step 41: Q3: Explain MPI_COMM_WORLD global communicator
 Step 42: Q3: Explain MPI_COMM_SELF local communicator
 Step 43: Q3: Explain MPI_COMM_NULL invalid handle
 Step 44: Q3: Design two-process PingPong message flow
+Step 45: Q3: Initialize counter at zero on Rank 0
