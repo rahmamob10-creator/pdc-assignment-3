@@ -11,3 +11,4 @@ Step 10: Q1: Add debug port 8000 in MPJ Parameters
 Step 11: Q1: Place breakpoints for local thread debugging
 Step 12: Q1: Inspect threads with Step Into and Step Over
 Step 13: Q1: Test Step Return in Debug Perspective
+Step 14: Q1: Compare multicore socket and cluster remote debug
