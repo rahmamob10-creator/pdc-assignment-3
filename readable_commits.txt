@@ -92,3 +92,4 @@ Step 91: Q2: Document mpjhalt daemon shutdown command
 Step 92: Q2: Pass JVM heap limits with mpjrun
 Step 93: Q2: Handle application CLI args with MPI.Init
 Step 94: Q2: Configure log levels for scripts and libraries
+Step 95: Q2: Configure daemon logging for cluster nodes
