@@ -16,3 +16,4 @@ Step 15: Q1: Fix cluster working directory state partition
 Step 16: Q2: Compare niodev pure Java socket driver
 Step 17: Q2: Compare hybdev shared memory and network driver
 Step 18: Q2: Compare native JNI MPI communication driver
+Step 19: Q2: Create Visual Studio empty DLL project
