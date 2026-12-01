@@ -45,3 +45,4 @@ Step 44: Q3: Design two-process PingPong message flow
 Step 45: Q3: Initialize counter at zero on Rank 0
 Step 46: Q3: Send counter from Rank 0 to Rank 1
 Step 47: Q3: Receive and increment counter on Rank 1
+Step 48: Q3: Return incremented counter to Rank 0
