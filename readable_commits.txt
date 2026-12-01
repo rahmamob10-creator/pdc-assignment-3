@@ -20,3 +20,4 @@ Step 19: Q2: Create Visual Studio empty DLL project
 Step 20: Q2: Configure JNI and MPI include directories
 Step 21: Q2: Link native MPI library in Visual Studio
 Step 22: Q2: Add native C and header files to DLL project
+Step 23: Q2: Build and deploy nativempjdev.dll to lib
