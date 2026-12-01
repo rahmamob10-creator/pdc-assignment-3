@@ -1,1 +1,2 @@
 Step 1: Q1: Verify JDK and Eclipse prerequisites
+Step 2: Q1: Unpack MPJ Express debugger package
