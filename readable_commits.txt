@@ -52,3 +52,4 @@ Step 51: Q4: Explain collective data distribution mechanics
 Step 52: Q4: Contrast Scatter distribution with Gather collection
 Step 53: Q4: Document sendbuf and sendoffset parameters
 Step 54: Q4: Document sendcount and sendtype parameters
+Step 55: Q4: Document recvbuf and recvoffset parameters
