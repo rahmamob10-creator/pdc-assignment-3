@@ -81,3 +81,4 @@ Step 80: Q2: Compare hybdev shared memory and network driver
 Step 81: Q2: Compare native JNI MPI communication driver
 Step 82: Q2: Create Visual Studio empty DLL project
 Step 83: Q2: Configure JNI and MPI include directories
+Step 84: Q2: Link native MPI library in Visual Studio
