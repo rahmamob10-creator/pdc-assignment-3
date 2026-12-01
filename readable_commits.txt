@@ -30,3 +30,4 @@ Step 29: Q2: Pass JVM heap limits with mpjrun
 Step 30: Q2: Handle application CLI args with MPI.Init
 Step 31: Q2: Configure log levels for scripts and libraries
 Step 32: Q2: Configure daemon logging for cluster nodes
+Step 33: Q3: Explain three-stage MPI application lifecycle
