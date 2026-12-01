@@ -65,3 +65,4 @@ Step 64: Q1: Verify JDK and Eclipse prerequisites
 Step 65: Q1: Unpack MPJ Express debugger package
 Step 66: Q1: Copy MPJ debugger JAR to Eclipse plugins
 Step 67: Q1: Launch Eclipse as Administrator
+Step 68: Q1: Verify MPJ Express run configuration option
