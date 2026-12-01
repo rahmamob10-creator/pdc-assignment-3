@@ -28,3 +28,4 @@ Step 27: Q2: Document mpjclean stuck process cleanup
 Step 28: Q2: Document mpjhalt daemon shutdown command
 Step 29: Q2: Pass JVM heap limits with mpjrun
 Step 30: Q2: Handle application CLI args with MPI.Init
+Step 31: Q2: Configure log levels for scripts and libraries
