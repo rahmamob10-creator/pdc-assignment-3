@@ -1,2 +1,3 @@
 Step 1: Q1: Verify JDK and Eclipse prerequisites
 Step 2: Q1: Unpack MPJ Express debugger package
+Step 3: Q1: Copy MPJ debugger JAR to Eclipse plugins
