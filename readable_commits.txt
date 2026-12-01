@@ -100,3 +100,4 @@ Step 99: Q3: Document MPI_COMM_RANK process ID role
 Step 100: Q3: Document MPI_SEND point-to-point transmit
 Step 101: Q3: Document MPI_RECV point-to-point receive
 Step 102: Q3: Document MPI_FINALIZE clean shutdown role
+Step 103: Q3: Contrast point-to-point and collective calls
