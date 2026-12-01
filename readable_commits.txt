@@ -69,3 +69,4 @@ Step 68: Q1: Verify MPJ Express run configuration option
 Step 69: Q1: Create Java project for MPJ Express
 Step 70: Q1: Add external mpj.jar to build path
 Step 71: Q1: Configure multicore device and process count
+Step 72: Q1: Set MPJ environment path for multicore run
