@@ -75,3 +75,4 @@ Step 74: Q1: Place breakpoints for local thread debugging
 Step 75: Q1: Inspect threads with Step Into and Step Over
 Step 76: Q1: Test Step Return in Debug Perspective
 Step 77: Q1: Compare multicore socket and cluster remote debug
+Step 78: Q1: Fix cluster working directory state partition
