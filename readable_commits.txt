@@ -61,3 +61,4 @@ Step 60: Q4: Scatter 4-element chunks to worker ranks
 Step 61: Q4: Double local array elements in workers
 Step 62: Q4: Gather doubled chunks back to root Rank 0
 Step 63: Q4: Print gathered doubled dataset at root
+Step 64: Q1: Verify JDK and Eclipse prerequisites
