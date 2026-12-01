@@ -85,3 +85,4 @@ Step 84: Q2: Link native MPI library in Visual Studio
 Step 85: Q2: Add native C and header files to DLL project
 Step 86: Q2: Build and deploy nativempjdev.dll to lib
 Step 87: Q2: Create cluster machines configuration file
+Step 88: Q2: Document mpjboot daemon startup command
