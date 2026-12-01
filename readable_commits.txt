@@ -89,3 +89,4 @@ Step 88: Q2: Document mpjboot daemon startup command
 Step 89: Q2: Document mpjstatus daemon health check
 Step 90: Q2: Document mpjclean stuck process cleanup
 Step 91: Q2: Document mpjhalt daemon shutdown command
+Step 92: Q2: Pass JVM heap limits with mpjrun
