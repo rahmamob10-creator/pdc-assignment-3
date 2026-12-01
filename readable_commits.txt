@@ -47,3 +47,4 @@ Step 46: Q3: Send counter from Rank 0 to Rank 1
 Step 47: Q3: Receive and increment counter on Rank 1
 Step 48: Q3: Return incremented counter to Rank 0
 Step 49: Q3: Loop ping-pong exchange until threshold 10
+Step 50: Q3: Terminate PingPong cleanly after counter 10
