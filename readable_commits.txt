@@ -24,3 +24,4 @@ Step 23: Q2: Build and deploy nativempjdev.dll to lib
 Step 24: Q2: Create cluster machines configuration file
 Step 25: Q2: Document mpjboot daemon startup command
 Step 26: Q2: Document mpjstatus daemon health check
+Step 27: Q2: Document mpjclean stuck process cleanup
