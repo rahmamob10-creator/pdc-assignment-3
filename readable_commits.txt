@@ -9,3 +9,4 @@ Step 8: Q1: Configure multicore device and process count
 Step 9: Q1: Set MPJ environment path for multicore run
 Step 10: Q1: Add debug port 8000 in MPJ Parameters
 Step 11: Q1: Place breakpoints for local thread debugging
+Step 12: Q1: Inspect threads with Step Into and Step Over
