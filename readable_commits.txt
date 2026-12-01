@@ -90,3 +90,4 @@ Step 89: Q2: Document mpjstatus daemon health check
 Step 90: Q2: Document mpjclean stuck process cleanup
 Step 91: Q2: Document mpjhalt daemon shutdown command
 Step 92: Q2: Pass JVM heap limits with mpjrun
+Step 93: Q2: Handle application CLI args with MPI.Init
