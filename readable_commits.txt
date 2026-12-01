@@ -35,3 +35,4 @@ Step 34: Q3: Document MPI_INIT environment setup role
 Step 35: Q3: Document MPI_COMM_SIZE process count role
 Step 36: Q3: Document MPI_COMM_RANK process ID role
 Step 37: Q3: Document MPI_SEND point-to-point transmit
+Step 38: Q3: Document MPI_RECV point-to-point receive
