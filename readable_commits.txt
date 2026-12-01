@@ -53,3 +53,4 @@ Step 52: Q4: Contrast Scatter distribution with Gather collection
 Step 53: Q4: Document sendbuf and sendoffset parameters
 Step 54: Q4: Document sendcount and sendtype parameters
 Step 55: Q4: Document recvbuf and recvoffset parameters
+Step 56: Q4: Document recvcount and recvtype parameters
