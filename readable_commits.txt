@@ -94,3 +94,4 @@ Step 93: Q2: Handle application CLI args with MPI.Init
 Step 94: Q2: Configure log levels for scripts and libraries
 Step 95: Q2: Configure daemon logging for cluster nodes
 Step 96: Q3: Explain three-stage MPI application lifecycle
+Step 97: Q3: Document MPI_INIT environment setup role
