@@ -96,3 +96,4 @@ Step 95: Q2: Configure daemon logging for cluster nodes
 Step 96: Q3: Explain three-stage MPI application lifecycle
 Step 97: Q3: Document MPI_INIT environment setup role
 Step 98: Q3: Document MPI_COMM_SIZE process count role
+Step 99: Q3: Document MPI_COMM_RANK process ID role
